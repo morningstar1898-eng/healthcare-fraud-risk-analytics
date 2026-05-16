@@ -106,6 +106,8 @@ notebooks/healthcare_fraud_eda.ipynb
 
 The notebook documents the analysis process and exports Tableau-ready CSV files into `data/processed/`.
 
+If you clone this project later, place the original Kaggle CSV in `data/raw/` before running the notebook or scripts.
+
 ### 4. Build the Tableau dashboard
 
 Use the guide in:
