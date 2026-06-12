@@ -1,4 +1,8 @@
-# Healthcare Fraud Detection Analytics Project
+# Project 01: Healthcare Fraud Risk Analytics
+
+**Portfolio owner:** Meagan Parsons  
+**Portfolio focus:** Healthcare analytics, fraud risk monitoring, SQL, Python, Tableau, and business intelligence  
+**Status:** Built project with SQL scripts, Python EDA, processed Tableau-ready extracts, and dashboard planning
 
 ## Business Objective
 
@@ -52,6 +56,12 @@ The goal is to demonstrate an end-to-end analyst workflow:
 │   └── 03_analysis_queries.sql
 ├── tableau/
 │   └── dashboard_blueprint.md
+├── visuals/
+│   ├── generate_charts.py
+│   ├── fraud_rate_by_claim_status.png
+│   ├── claim_amount_distribution.png
+│   ├── fraud_rate_by_amount_band.png
+│   └── fraud_rate_by_specialty.png
 └── README.md
 ```
 
@@ -138,6 +148,34 @@ Healthcare Fraud Risk Monitoring Dashboard
 - General Practice has the highest specialty-level fraud rate in the current dataset.
 - Claim amount, approval ratio, provider monthly volume, and submission delay are useful features for fraud-risk segmentation.
 
+## Key Visualizations
+
+### Fraud Rate by Claim Status
+Rejected and pending claims carry fraud rates above 22%, compared to just 2.2% for approved claims — a 10x difference that points to claim-status as a strong risk signal.
+
+![Fraud Rate by Claim Status](visuals/fraud_rate_by_claim_status.png)
+
+### Claim Amount Distribution: Fraud vs Non-Fraud
+Fraudulent claims skew toward higher dollar amounts. The overlap zone between $500 and $1,000 is where volume-based screening becomes most valuable.
+
+![Claim Amount Distribution](visuals/claim_amount_distribution.png)
+
+### Fraud Rate by Claim Amount Band
+Fraud risk escalates sharply with claim size: claims over $2,000 have a 51% fraud rate, while claims under $250 sit below 2%.
+
+![Fraud Rate by Claim Amount Band](visuals/fraud_rate_by_amount_band.png)
+
+### Fraud Rate by Provider Specialty
+General Practice leads all specialties at 9.7%, followed by Internal Medicine (8.7%) and Orthopedics (8.5%). The dashed line marks the portfolio-wide average of 8.29%.
+
+![Fraud Rate by Provider Specialty](visuals/fraud_rate_by_specialty.png)
+
 ## Recruiter Summary
 
 This project demonstrates how I approach a real analytics problem: start with business context, profile the data, clean and validate it in SQL, engineer meaningful risk indicators, summarize patterns, and communicate insights through Tableau. The final output is designed to be auditable, reproducible, and understandable to both technical and non-technical stakeholders.
+
+## Portfolio Links
+
+- LinkedIn: [www.linkedin.com/in/meagan-parsons-37321a177](https://www.linkedin.com/in/meagan-parsons-37321a177)
+- GitHub: [github.com/morningstar1898-eng](https://github.com/morningstar1898-eng)
+- Tableau Public: [public.tableau.com/app/profile/meagan.parsons/vizzes](https://public.tableau.com/app/profile/meagan.parsons/vizzes)
